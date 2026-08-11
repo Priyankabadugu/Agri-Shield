@@ -1,0 +1,6 @@
+{
+  "name": "AgriShield AI",
+  "description": "Next-generation agritech platform combining AI leaf disease diagnosis, live weather action windows, satellite field analysis, regional outbreak alerts, and multilingual voice agronomy guidance.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
